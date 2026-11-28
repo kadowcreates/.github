@@ -1,0 +1,5 @@
+# .github
+
+Default files for every repository in this account that has no copy of its own: issue forms,
+the pull request template, CONTRIBUTING and SECURITY. A repository's own file overrides the
+default here. GitHub requires this repository to be public; it holds templates only.

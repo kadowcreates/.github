@@ -1,0 +1,10 @@
+name: Feature
+description: Propose new behavior.
+body:
+  - type: textarea
+    id: problem
+    attributes: {label: "What problem does it solve?"}
+    validations: {required: true}
+  - type: textarea
+    id: done
+    attributes: {label: "How will we know it works?"}
