@@ -1,5 +1,6 @@
 name: Feature
 description: Propose new behavior.
+labels: [enhancement]
 body:
   - type: textarea
     id: problem
